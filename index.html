@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Ademola Okesanjo – Front-end developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500&family=Barlow+Condensed:wght@700&family=Chivo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="split">
+      <aside class="left" aria-label="About Ademola">
+        <h1>Ademola Okesanjo</h1>
+        <p class="tag">
+          A developer in training who builds clean, working web apps.
+        </p>
+        <p class="copy">
+          I’m a London-based developer in training with a graphic design
+          background. I’m studying software development, covering HTML, CSS,
+          Tailwind CSS, JavaScript, Node.js and Python, and I use Git and GitHub
+          for version control.
+        </p>
+        <p class="copy">
+          I use Claude to move faster, then read, test and question what it
+          gives me before I keep it. Before tech, I spent several years in
+          security and concierge roles where accuracy, calm problem-solving and
+          clear communication were part of every shift.
+        </p>
+        <div class="facts">
+          <div><b>Now learning:</b> TypeScript and React</div>
+          <div><b>Certified:</b> Cyber Security Level 2</div>
+          <div><b>Design:</b> A in A-Level Graphic Design</div>
+        </div>
+        <ul class="links">
+          <li>
+            <a href="mailto:Farouk.okesanjo@yahoo.com"
+              >Farouk.okesanjo@yahoo.com</a
+            >
+          </li>
+          <li><a href="tel:+447544976368">07544 976368</a></li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/ademola-o-400802130/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/Ademola-O"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <main class="right" id="right">
+        <div class="bar">
+          Currently viewing <a href="#demo">the demo</a> and
+          <a href="#projects">my projects</a>.
+        </div>
+
+        <section class="demo" id="demo">
+          <h2>Try the idea behind my banking app</h2>
+          <p class="note">
+            A small demo built for this page. It uses the same rules I tested in
+            my banking project.
+          </p>
+          <div class="accts">
+            <div class="acct" id="box-current">
+              <span>Current</span><output id="bal-current">£1,200.00</output>
+            </div>
+            <div class="acct" id="box-savings">
+              <span>Savings</span><output id="bal-savings">£300.00</output>
+            </div>
+          </div>
+          <div class="row">
+            <label
+              >Action
+              <select id="action">
+                <option value="deposit">Deposit</option>
+                <option value="withdraw">Withdraw</option>
+                <option value="transfer">Transfer to other account</option>
+              </select>
+            </label>
+            <label
+              >Account
+              <select id="account">
+                <option value="current">Current</option>
+                <option value="savings">Savings</option>
+              </select>
+            </label>
+          </div>
+          <label style="margin-top: 0.6rem"
+            >Amount (£)
+            <input
+              id="amount"
+              type="number"
+              min="0.01"
+              step="0.01"
+              inputmode="decimal"
+              value="50"
+            />
+          </label>
+          <button id="go" type="button">Confirm</button>
+          <p id="msg" role="status" aria-live="polite"></p>
+        </section>
+
+        <div id="projects">
+          <article class="item">
+            <h2>Banking app</h2>
+            <p class="by">Built during my software development course</p>
+            <a
+              class="shot has-img"
+              style="--pos: 50% 35%"
+              href="https://github.com/Ademola-O/Simple-Banking-Application"
+              aria-label="Banking app on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="images/banking-app.jpg"
+                alt="Screenshot of a banking dashboard with balances, a growth chart and deposit, withdraw and transfer buttons"
+              /><span class="badge">#1</span><span class="go">GitHub ↗</span></a
+            >
+            <p class="d">
+              NovaBank, styled as a banking dashboard. Lets users deposit and
+              withdraw money and transfer funds between accounts. I tested that
+              transfers moved the correct amount, that the app blocked users
+              from sending money they did not have, and that the accounts
+              connected properly.
+            </p>
+          </article>
+          <article class="item">
+            <h2>Trading app</h2>
+            <p class="by">Built during my software development course</p>
+            <a
+              class="shot s2 has-img full"
+              style="--ar: 1200/534"
+              href="https://github.com/Ademola-O/My-Trading-App-developed"
+              aria-label="Trading app on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="images/trading-app.jpg"
+                alt="Screenshot of a trading dashboard with portfolio value, a growth chart and a quick trade panel with buy and sell buttons"
+              /><span class="badge">#2</span><span class="go">GitHub ↗</span></a
+            >
+            <p class="d">
+              A front-end build styled with HTML and CSS to look like a trading
+              platform. It has limited functionality: you can buy and sell fake
+              stock, and JavaScript shows a pop-up message for each action. The
+              other pages are not built.
+            </p>
+          </article>
+          <article class="item">
+            <h2>Online diary</h2>
+            <p class="by">Built during my software development course</p>
+            <a
+              class="shot s3 has-img"
+              href="https://github.com/Ademola-O/My-Digital-Diary-Project"
+              aria-label="Online diary on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="images/online-diary.jpg"
+                alt="Screenshot of the My Digital Diary home page showing a grid of diary entry cards"
+              /><span class="badge">#3</span><span class="go">GitHub ↗</span></a
+            >
+            <p class="d">
+              Add and remove entries. Entries are saved in local storage so they
+              are still there when you return.
+            </p>
+          </article>
+          <article class="item">
+            <h2>To-do list</h2>
+            <p class="by">Built during my software development course</p>
+            <a
+              class="shot has-img fit"
+              href="https://github.com/Ademola-O/To-Do-List-Project"
+              aria-label="To-do list on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="images/to-do-list.jpg"
+                alt="Screenshot of the To-Do List app with a Daily Planner header, an add task field and a list of tasks with checkboxes and Remove buttons"
+              /><span class="badge">#4</span><span class="go">GitHub ↗</span></a
+            >
+            <p class="d">Add tasks, tick them off and remove them.</p>
+          </article>
+          <article class="item">
+            <h2>Simple notes app</h2>
+            <p class="by">Built during my software development course</p>
+            <a
+              class="shot s2 has-img"
+              href="https://github.com/Ademola-O/Simple-Notes-App-Project"
+              aria-label="Simple notes app on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="images/notes-app.jpg"
+                alt="Screenshot of the My Notes app with title and content fields and a Save Note button"
+              /><span class="badge">#5</span><span class="go">GitHub ↗</span></a
+            >
+            <p class="d">A simple app for writing and keeping notes.</p>
+          </article>
+          <article class="item">
+            <h2>Flexbox practice</h2>
+            <p class="by">Practice project</p>
+            <a
+              class="shot s3 has-img tri"
+              href="https://github.com/Ademola-O/Flexbox-Practice"
+              aria-label="Flexbox practice on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="images/flexbox-dashboard.jpg"
+                alt="Screenshot of a dashboard layout with a dark sidebar, a welcome header with search, and a row of cards built with CSS Grid"
+              /><img
+                src="images/flexbox-grid.jpg"
+                alt="Screenshot of a responsive grid layout with Flexbox cards and Read More buttons"
+              /><img
+                src="images/flexbox-centred.jpg"
+                alt="Screenshot of a centred floating card layout with three cards under a fixed navigation bar"
+              /><span class="badge">#6</span><span class="go">GitHub ↗</span></a
+            >
+            <p class="d">
+              Three layout practice pages built with CSS Flexbox and Grid: a
+              responsive grid of cards, a dashboard with a sidebar, and a
+              centred floating card layout.
+            </p>
+          </article>
+        </div>
+        <div class="end">
+          All the code is on
+          <a
+            href="https://github.com/Ademola-O"
+            target="_blank"
+            rel="noopener noreferrer"
+            >my GitHub</a
+          >.
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
