@@ -133,11 +133,12 @@
               /><span class="badge">#1</span><span class="go">GitHub ↗</span></a
             >
             <p class="d">
-              NovaBank, styled as a banking dashboard. Lets users deposit and
-              withdraw money and transfer funds between accounts. I tested that
-              transfers moved the correct amount, that the app blocked users
-              from sending money they did not have, and that the accounts
-              connected properly.
+              NovaBank, a banking dashboard built with HTML, CSS and JavaScript. Deposit,
+              withdraw and transfer between three accounts, with a balance chart and
+              searchable transactions. Money is stored in cents to avoid rounding errors,
+              and the banking rules are separate from the page, so I could write 28
+              automated tests, including one that checks a transfer never changes the
+              total.
             </p>
           </article>
           <article class="item">
@@ -211,7 +212,10 @@
                 alt="Screenshot of the My Notes app with title and content fields and a Save Note button"
               /><span class="badge">#5</span><span class="go">GitHub ↗</span></a
             >
-            <p class="d">A simple app for writing and keeping notes.</p>
+           <p class="d">
+              A simple app for writing and deleting notes, with a dark and light mode
+              that remembers your choice.
+            </p>
           </article>
 
            <article class="item">
@@ -228,7 +232,19 @@
                 alt="Screenshot of the Morning weather bot with title, sections to display data and date"
               /><span class="badge">#6</span><span class="go">GitHub ↗</span></a
             >
-            <p class="d">An automated morning weather bot that gets the weather every morning and updates the data.</p>
+           <p class="d">
+  A bot that runs by itself every morning using GitHub Actions. A Node.js
+  script fetches London's forecast from a free weather API, saves it as a
+  report and commits it to the repo. A small web page shows the latest
+  report. If the API fails, the run fails visibly instead of hiding the
+  problem.
+  <a
+    href="https://ademola-o.github.io/morning-weather-bot/"
+    target="_blank"
+    rel="noopener noreferrer"
+    >View the live page ↗</a
+  >
+</p>
           </article>
 
            <article class="item">
@@ -245,7 +261,12 @@
                 alt="Screenshot of the My Upgraded Notes app with title and content fields and a Save Note button"
               /><span class="badge">#7</span><span class="go">GitHub ↗</span></a
             >
-            <p class="d">An upgraded version of the simple app for writing and keeping notes.</p>
+           <p class="d">
+              A restyled version with a gradient background, a frosted-glass card,
+              colour-coded notes, a friendly empty state and dark mode. Same logic as the
+              first version, with a new look.
+           </p>
+             
           </article>
           
           <article class="item">
